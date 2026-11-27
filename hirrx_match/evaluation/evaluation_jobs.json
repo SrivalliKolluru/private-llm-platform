@@ -1,0 +1,43 @@
+
+[
+  {
+    "job_id": "EVAL_JOB_001",
+    "job_title": "General Physician",
+    "required_skills": ["MBBS", "Patient Care", "Diagnosis", "Clinical Documentation", "Emergency Care"],
+    "mandatory_qualifications": ["MBBS"],
+    "experience_required": 3,
+    "location": "Hyderabad"
+  },
+  {
+    "job_id": "EVAL_JOB_002",
+    "job_title": "Cardiologist",
+    "required_skills": ["MBBS", "MD Cardiology", "ECG", "Echocardiography", "Cardiac Care"],
+    "mandatory_qualifications": ["MBBS", "MD Cardiology"],
+    "experience_required": 5,
+    "location": "Bangalore"
+  },
+  {
+    "job_id": "EVAL_JOB_003",
+    "job_title": "Pediatrician",
+    "required_skills": ["MBBS", "MD Pediatrics", "Child Healthcare", "Vaccination", "Patient Care"],
+    "mandatory_qualifications": ["MBBS", "MD Pediatrics"],
+    "experience_required": 2,
+    "location": "Hyderabad"
+  },
+  {
+    "job_id": "EVAL_JOB_004",
+    "job_title": "Emergency Medicine Physician",
+    "required_skills": ["MBBS", "Emergency Care", "Patient Assessment", "Diagnosis", "Clinical Documentation"],
+    "mandatory_qualifications": ["MBBS"],
+    "experience_required": 4,
+    "location": "Chennai"
+  },
+  {
+    "job_id": "EVAL_JOB_005",
+    "job_title": "General Medicine Specialist",
+    "required_skills": ["MBBS", "MD General Medicine", "Internal Medicine", "Diagnosis", "Patient Care"],
+    "mandatory_qualifications": ["MBBS", "MD General Medicine"],
+    "experience_required": 5,
+    "location": "Hyderabad"
+  }
+]

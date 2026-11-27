@@ -1,0 +1,12 @@
+{
+    "total_questions": 40,
+    "answerable_questions": 32,
+    "unanswerable_questions": 8,
+    "Recall@5": 1.0,
+    "MRR": 0.9766,
+    "Citation_Precision": 1.0,
+    "Numeric_Faithfulness": 1.0,
+    "Refusal_Accuracy": 1.0,
+    "correct_refusals": 8,
+    "unanswerable_count": 8
+}

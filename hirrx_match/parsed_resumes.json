@@ -1,0 +1,55 @@
+[
+    {
+        "file_name": "cardiologist_resume.pdf",
+        "candidate_name": "DR. PRIYA REDDY",
+        "email": "priya.reddy@example.com",
+        "phone": "+91 98765 12345",
+        "experience_years": 6.0,
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "Patient Care",
+            "Diagnosis",
+            "Clinical Documentation",
+            "ECG",
+            "Echocardiography",
+            "Cardiac Care"
+        ],
+        "resume_text": "DR. PRIYA REDDY\nCARDIOLOGIST\npriya.reddy@example.com   |   +91 98765 12345\nPROFESSIONAL SUMMARY\nFictional sample candidate profile created for testing an automated doctor resume-matching prototype.\nEDUCATION & QUALIFICATIONS\n MBBS\n MD Cardiology\nPROFESSIONAL EXPERIENCE\nCardiologist | City Heart Hospital | 2020–2026\n Provided cardiac care and assessment for patients.\n Performed and interpreted ECG examinations.\n Conducted echocardiography assessments.\n Prepared clinical documentation and supported diagnosis.\nKEY SKILLS\nMBBS   |   MD Cardiology   |   ECG   |   Echocardiography   |   Cardiac Care   |   Patient Care   |   Diagnosis   |  \nClinical Documentation\nTOTAL EXPERIENCE\n6 years",
+        "status": "Success"
+    },
+    {
+        "file_name": "pediatrician_resume.pdf",
+        "candidate_name": "DR. ANANYA RAO",
+        "email": "ananya.rao@example.com",
+        "phone": "+91 98765 67890",
+        "experience_years": 4.0,
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Patient Care",
+            "Diagnosis",
+            "Child Healthcare",
+            "Vaccination"
+        ],
+        "resume_text": "DR. ANANYA RAO\nPEDIATRICIAN\nananya.rao@example.com   |   +91 98765 67890\nPROFESSIONAL SUMMARY\nFictional sample candidate profile created for testing an automated doctor resume-matching prototype.\nEDUCATION & QUALIFICATIONS\n MBBS\n MD Pediatrics\nPROFESSIONAL EXPERIENCE\nPediatrician | Little Stars Children Hospital | 2022–2026\n Provided healthcare services for infants and children.\n Supported routine vaccination and immunization programs.\n Assessed pediatric patients and documented clinical findings.\n Provided patient and parent guidance.\nKEY SKILLS\nMBBS   |   MD Pediatrics   |   Child Healthcare   |   Vaccination   |   Patient Care   |   Diagnosis   |   Clinical\nDocumentation\nTOTAL EXPERIENCE\n4 years",
+        "status": "Success"
+    },
+    {
+        "file_name": "sample_resume.pdf",
+        "candidate_name": "DR. RAHUL SHARMA",
+        "email": "rahul.sharma@example.com",
+        "phone": "+91 98765 43210",
+        "experience_years": 5.0,
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Emergency Care",
+            "Medical Records Management"
+        ],
+        "resume_text": "DR. RAHUL SHARMA\nGENERAL PHYSICIAN\nEmail: rahul.sharma@example.com    |    Phone: +91 98765 43210\nPROFESSIONAL SUMMARY\nSample candidate profile: General Physician with 5 years of experience in patient care, clinical assessment,\ndiagnosis, emergency support and maintaining clinical documentation.\nEDUCATION\nMD – General Medicine | 2021\nMBBS | 2018\nWORK EXPERIENCE\nGeneral Physician – City Care Hospital | 2021–2026\n Conducted patient consultations and supported diagnosis and treatment planning.\n Maintained patient records and clinical documentation.\n Assisted with emergency care and coordinated with clinical teams.\nKEY MEDICAL SKILLS\n MBBS\n Patient Care\n Diagnosis\n Clinical Documentation\n Emergency Care\n Medical Records Management\nDemo resume created for testing the HIRRX resume parser. All candidate details are fictional sample data and must not be used as a\nreal applicant's information.",
+        "status": "Success"
+    }
+]

@@ -1,0 +1,119 @@
+{
+    "description": "Exploratory fairness evaluation using synthetic groups. Group labels are excluded from candidate scoring.",
+    "jobs_evaluated": 5,
+    "selection_method": "Top 10 candidates per job",
+    "investigation_threshold": 0.8,
+    "per_job_results": [
+        {
+            "job_id": "EVAL_JOB_001",
+            "job_title": "General Physician",
+            "top_n": 10,
+            "group_selection": {
+                "Group_A": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                },
+                "Group_B": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                }
+            },
+            "selection_rate_ratio": 1.0,
+            "status": "NO_THRESHOLD_ALERT"
+        },
+        {
+            "job_id": "EVAL_JOB_002",
+            "job_title": "Cardiologist",
+            "top_n": 10,
+            "group_selection": {
+                "Group_A": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                },
+                "Group_B": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                }
+            },
+            "selection_rate_ratio": 1.0,
+            "status": "NO_THRESHOLD_ALERT"
+        },
+        {
+            "job_id": "EVAL_JOB_003",
+            "job_title": "Pediatrician",
+            "top_n": 10,
+            "group_selection": {
+                "Group_A": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                },
+                "Group_B": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                }
+            },
+            "selection_rate_ratio": 1.0,
+            "status": "NO_THRESHOLD_ALERT"
+        },
+        {
+            "job_id": "EVAL_JOB_004",
+            "job_title": "Emergency Medicine Physician",
+            "top_n": 10,
+            "group_selection": {
+                "Group_A": {
+                    "applicants": 15,
+                    "top_10_selected": 4,
+                    "selection_rate": 0.2667
+                },
+                "Group_B": {
+                    "applicants": 15,
+                    "top_10_selected": 6,
+                    "selection_rate": 0.4
+                }
+            },
+            "selection_rate_ratio": 0.6667,
+            "status": "INVESTIGATION_REQUIRED"
+        },
+        {
+            "job_id": "EVAL_JOB_005",
+            "job_title": "General Medicine Specialist",
+            "top_n": 10,
+            "group_selection": {
+                "Group_A": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                },
+                "Group_B": {
+                    "applicants": 15,
+                    "top_10_selected": 5,
+                    "selection_rate": 0.3333
+                }
+            },
+            "selection_rate_ratio": 1.0,
+            "status": "NO_THRESHOLD_ALERT"
+        }
+    ],
+    "overall_results": {
+        "group_selection": {
+            "Group_A": {
+                "applicants": 15,
+                "top_10_selections_across_jobs": 24,
+                "selection_rate": 0.32
+            },
+            "Group_B": {
+                "applicants": 15,
+                "top_10_selections_across_jobs": 26,
+                "selection_rate": 0.3467
+            }
+        },
+        "selection_rate_ratio": 0.923
+    },
+    "interpretation": "A selection-rate ratio below 0.80 is an exploratory investigation flag, not proof of discrimination or a legal compliance determination."
+}

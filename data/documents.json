@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": "DOC001",
+    "college": "ABC Medical College",
+    "state": "Haryana",
+    "session": "2025-26",
+    "type": "fee",
+    "content": "ABC Medical College Haryana tuition fee for 2025-26 is INR 1200000 per year."
+  },
+  {
+    "id": "DOC002",
+    "college": "ABC Medical College",
+    "state": "Haryana",
+    "session": "2026-27",
+    "type": "fee",
+    "content": "ABC Medical College Haryana tuition fee for 2026-27 is INR 1350000 per year."
+  },
+  {
+    "id": "DOC003",
+    "college": "XYZ Medical College",
+    "state": "Telangana",
+    "session": "2025-26",
+    "type": "fee",
+    "content": "XYZ Medical College Telangana tuition fee for 2025-26 is INR 1000000 per year."
+  },
+  {
+    "id": "DOC004",
+    "college": "XYZ Medical College",
+    "state": "Telangana",
+    "session": "2026-27",
+    "type": "fee",
+    "content": "XYZ Medical College Telangana tuition fee for 2026-27 is INR 1150000 per year."
+  },
+  {
+    "id": "DOC005",
+    "college": "ABC Medical College",
+    "state": "Haryana",
+    "session": "2026-27",
+    "type": "bond",
+    "content": "ABC Medical College Haryana bond requirement for 2026-27 is INR 500000."
+  },
+  {
+    "id": "DOC006",
+    "college": "Sunrise Medical College",
+    "state": "Karnataka",
+    "session": "2025-26",
+    "type": "fee",
+    "content": "Sunrise Medical College Karnataka tuition fee for 2025-26 is INR 900000 per year."
+  },
+  {
+    "id": "DOC007",
+    "college": "Sunrise Medical College",
+    "state": "Karnataka",
+    "session": "2026-27",
+    "type": "fee",
+    "content": "Sunrise Medical College Karnataka tuition fee for 2026-27 is INR 980000 per year."
+  },
+  {
+    "id": "DOC008",
+    "college": "Green Valley Medical College",
+    "state": "Maharashtra",
+    "session": "2025-26",
+    "type": "fee",
+    "content": "Green Valley Medical College Maharashtra tuition fee for 2025-26 is INR 1100000 per year."
+  },
+  {
+    "id": "DOC009",
+    "college": "Green Valley Medical College",
+    "state": "Maharashtra",
+    "session": "2026-27",
+    "type": "fee",
+    "content": "Green Valley Medical College Maharashtra tuition fee for 2026-27 is INR 1250000 per year."
+  },
+  {
+    "id": "DOC010",
+    "college": "Riverbank Medical College",
+    "state": "West Bengal",
+    "session": "2025-26",
+    "type": "fee",
+    "content": "Riverbank Medical College West Bengal tuition fee for 2025-26 is INR 850000 per year."
+  },
+  {
+    "id": "DOC011",
+    "college": "Riverbank Medical College",
+    "state": "West Bengal",
+    "session": "2026-27",
+    "type": "fee",
+    "content": "Riverbank Medical College West Bengal tuition fee for 2026-27 is INR 950000 per year."
+  },
+  {
+    "id": "DOC012",
+    "college": "Eastern Medical College",
+    "state": "Odisha",
+    "session": "2025-26",
+    "type": "fee",
+    "content": "Eastern Medical College Odisha tuition fee for 2025-26 is INR 750000 per year."
+  },
+  {
+    "id": "DOC013",
+    "college": "Eastern Medical College",
+    "state": "Odisha",
+    "session": "2026-27",
+    "type": "fee",
+    "content": "Eastern Medical College Odisha tuition fee for 2026-27 is INR 820000 per year."
+  },
+  {
+    "id": "DOC014",
+    "college": "Sunrise Medical College",
+    "state": "Karnataka",
+    "session": "2026-27",
+    "type": "bond",
+    "content": "Sunrise Medical College Karnataka bond requirement for 2026-27 is INR 300000."
+  },
+  {
+    "id": "DOC015",
+    "college": "Green Valley Medical College",
+    "state": "Maharashtra",
+    "session": "2026-27",
+    "type": "bond",
+    "content": "Green Valley Medical College Maharashtra bond requirement for 2026-27 is INR 400000."
+  },
+  {
+    "id": "DOC016",
+    "college": "Riverbank Medical College",
+    "state": "West Bengal",
+    "session": "2026-27",
+    "type": "bond",
+    "content": "Riverbank Medical College West Bengal bond requirement for 2026-27 is INR 250000."
+  },
+  {
+    "id": "DOC017",
+    "college": "Eastern Medical College",
+    "state": "Odisha",
+    "session": "2026-27",
+    "type": "bond",
+    "content": "Eastern Medical College Odisha bond requirement for 2026-27 is INR 200000."
+  },
+  {
+    "id": "DOC018",
+    "college": "ABC Medical College",
+    "state": "Haryana",
+    "session": "2025-26",
+    "type": "admission",
+    "content": "ABC Medical College Haryana admission information for 2025-26 includes undergraduate medical counselling."
+  },
+  {
+    "id": "DOC019",
+    "college": "XYZ Medical College",
+    "state": "Telangana",
+    "session": "2026-27",
+    "type": "admission",
+    "content": "XYZ Medical College Telangana admission information for 2026-27 includes NEET counselling."
+  },
+  {
+    "id": "DOC020",
+    "college": "Sunrise Medical College",
+    "state": "Karnataka",
+    "session": "2026-27",
+    "type": "admission",
+    "content": "Sunrise Medical College Karnataka admission information for 2026-27 includes medical seat allocation."
+  },
+  {
+    "id": "DOC021",
+    "college": "Green Valley Medical College",
+    "state": "Maharashtra",
+    "session": "2025-26",
+    "type": "admission",
+    "content": "Green Valley Medical College Maharashtra admission information for 2025-26 includes undergraduate medical admissions."
+  },
+  {
+    "id": "DOC022",
+    "college": "Riverbank Medical College",
+    "state": "West Bengal",
+    "session": "2026-27",
+    "type": "admission",
+    "content": "Riverbank Medical College West Bengal admission information for 2026-27 includes counselling procedures."
+  },
+  {
+    "id": "DOC023",
+    "college": "Eastern Medical College",
+    "state": "Odisha",
+    "session": "2025-26",
+    "type": "admission",
+    "content": "Eastern Medical College Odisha admission information for 2025-26 includes undergraduate counselling."
+  },
+  {
+    "id": "DOC024",
+    "college": "General Information",
+    "state": "India",
+    "session": "2026-27",
+    "type": "noise",
+    "content": "Medical colleges provide classrooms, libraries, laboratories and student facilities."
+  },
+  {
+    "id": "DOC025",
+    "college": "General Information",
+    "state": "India",
+    "session": "2025-26",
+    "type": "noise",
+    "content": "Medical education includes clinical training, academic study and practical learning."
+  }
+]

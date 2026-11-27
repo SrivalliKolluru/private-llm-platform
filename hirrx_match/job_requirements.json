@@ -1,0 +1,53 @@
+
+[
+  {
+    "job_id": "DOC_JOB_001",
+    "job_title": "General Physician",
+    "required_skills": [
+      "MBBS",
+      "Patient Care",
+      "Diagnosis",
+      "Clinical Documentation",
+      "Emergency Care"
+    ],
+    "mandatory_qualifications": [
+      "MBBS"
+    ],
+    "experience_required": 3,
+    "location": "Hyderabad"
+  },
+  {
+    "job_id": "DOC_JOB_002",
+    "job_title": "Cardiologist",
+    "required_skills": [
+      "MBBS",
+      "MD Cardiology",
+      "ECG",
+      "Echocardiography",
+      "Cardiac Care"
+    ],
+    "mandatory_qualifications": [
+      "MBBS",
+      "MD Cardiology"
+    ],
+    "experience_required": 5,
+    "location": "Bangalore"
+  },
+  {
+    "job_id": "DOC_JOB_003",
+    "job_title": "Pediatrician",
+    "required_skills": [
+      "MBBS",
+      "MD Pediatrics",
+      "Child Healthcare",
+      "Vaccination",
+      "Patient Care"
+    ],
+    "mandatory_qualifications": [
+      "MBBS",
+      "MD Pediatrics"
+    ],
+    "experience_required": 2,
+    "location": "Hyderabad"
+  }
+]

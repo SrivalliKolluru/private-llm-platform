@@ -1,0 +1,261 @@
+[
+    {
+        "job_id": "DOC_JOB_001",
+        "job_title": "General Physician",
+        "candidates": [
+            {
+                "candidate_id": "CAND003",
+                "candidate_name": "DR. RAHUL SHARMA",
+                "job_id": "DOC_JOB_001",
+                "job_title": "General Physician",
+                "match_percentage": 100.0,
+                "skill_score": 100.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "patient care",
+                    "diagnosis",
+                    "clinical documentation",
+                    "emergency care"
+                ],
+                "missing_skills": [],
+                "mandatory_qualification_status": "PASS",
+                "eligibility_status": "ELIGIBLE_FOR_REVIEW",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [],
+                "experience_years": 5.0,
+                "required_experience": 3
+            },
+            {
+                "candidate_id": "CAND001",
+                "candidate_name": "DR. PRIYA REDDY",
+                "job_id": "DOC_JOB_001",
+                "job_title": "General Physician",
+                "match_percentage": 84.0,
+                "skill_score": 80.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "patient care",
+                    "diagnosis",
+                    "clinical documentation"
+                ],
+                "missing_skills": [
+                    "Emergency Care"
+                ],
+                "mandatory_qualification_status": "PASS",
+                "eligibility_status": "ELIGIBLE_FOR_REVIEW",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [],
+                "experience_years": 6.0,
+                "required_experience": 3
+            },
+            {
+                "candidate_id": "CAND002",
+                "candidate_name": "DR. ANANYA RAO",
+                "job_id": "DOC_JOB_001",
+                "job_title": "General Physician",
+                "match_percentage": 68.0,
+                "skill_score": 60.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "patient care",
+                    "diagnosis"
+                ],
+                "missing_skills": [
+                    "Clinical Documentation",
+                    "Emergency Care"
+                ],
+                "mandatory_qualification_status": "PASS",
+                "eligibility_status": "ELIGIBLE_FOR_REVIEW",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [],
+                "experience_years": 4.0,
+                "required_experience": 3
+            }
+        ]
+    },
+    {
+        "job_id": "DOC_JOB_002",
+        "job_title": "Cardiologist",
+        "candidates": [
+            {
+                "candidate_id": "CAND001",
+                "candidate_name": "DR. PRIYA REDDY",
+                "job_id": "DOC_JOB_002",
+                "job_title": "Cardiologist",
+                "match_percentage": 100.0,
+                "skill_score": 100.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "md cardiology",
+                    "ecg",
+                    "echocardiography",
+                    "cardiac care"
+                ],
+                "missing_skills": [],
+                "mandatory_qualification_status": "PASS",
+                "eligibility_status": "ELIGIBLE_FOR_REVIEW",
+                "matched_qualifications": [
+                    "mbbs",
+                    "md cardiology"
+                ],
+                "missing_qualifications": [],
+                "experience_years": 6.0,
+                "required_experience": 5
+            },
+            {
+                "candidate_id": "CAND003",
+                "candidate_name": "DR. RAHUL SHARMA",
+                "job_id": "DOC_JOB_002",
+                "job_title": "Cardiologist",
+                "match_percentage": 36.0,
+                "skill_score": 20.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs"
+                ],
+                "missing_skills": [
+                    "MD Cardiology",
+                    "ECG",
+                    "Echocardiography",
+                    "Cardiac Care"
+                ],
+                "mandatory_qualification_status": "REVIEW_REQUIRED",
+                "eligibility_status": "REVIEW_REQUIRED",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [
+                    "md cardiology"
+                ],
+                "experience_years": 5.0,
+                "required_experience": 5
+            },
+            {
+                "candidate_id": "CAND002",
+                "candidate_name": "DR. ANANYA RAO",
+                "job_id": "DOC_JOB_002",
+                "job_title": "Cardiologist",
+                "match_percentage": 32.0,
+                "skill_score": 20.0,
+                "experience_score": 80.0,
+                "matched_skills": [
+                    "mbbs"
+                ],
+                "missing_skills": [
+                    "MD Cardiology",
+                    "ECG",
+                    "Echocardiography",
+                    "Cardiac Care"
+                ],
+                "mandatory_qualification_status": "REVIEW_REQUIRED",
+                "eligibility_status": "REVIEW_REQUIRED",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [
+                    "md cardiology"
+                ],
+                "experience_years": 4.0,
+                "required_experience": 5
+            }
+        ]
+    },
+    {
+        "job_id": "DOC_JOB_003",
+        "job_title": "Pediatrician",
+        "candidates": [
+            {
+                "candidate_id": "CAND002",
+                "candidate_name": "DR. ANANYA RAO",
+                "job_id": "DOC_JOB_003",
+                "job_title": "Pediatrician",
+                "match_percentage": 100.0,
+                "skill_score": 100.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "md pediatrics",
+                    "child healthcare",
+                    "vaccination",
+                    "patient care"
+                ],
+                "missing_skills": [],
+                "mandatory_qualification_status": "PASS",
+                "eligibility_status": "ELIGIBLE_FOR_REVIEW",
+                "matched_qualifications": [
+                    "mbbs",
+                    "md pediatrics"
+                ],
+                "missing_qualifications": [],
+                "experience_years": 4.0,
+                "required_experience": 2
+            },
+            {
+                "candidate_id": "CAND001",
+                "candidate_name": "DR. PRIYA REDDY",
+                "job_id": "DOC_JOB_003",
+                "job_title": "Pediatrician",
+                "match_percentage": 52.0,
+                "skill_score": 40.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "patient care"
+                ],
+                "missing_skills": [
+                    "MD Pediatrics",
+                    "Child Healthcare",
+                    "Vaccination"
+                ],
+                "mandatory_qualification_status": "REVIEW_REQUIRED",
+                "eligibility_status": "REVIEW_REQUIRED",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [
+                    "md pediatrics"
+                ],
+                "experience_years": 6.0,
+                "required_experience": 2
+            },
+            {
+                "candidate_id": "CAND003",
+                "candidate_name": "DR. RAHUL SHARMA",
+                "job_id": "DOC_JOB_003",
+                "job_title": "Pediatrician",
+                "match_percentage": 52.0,
+                "skill_score": 40.0,
+                "experience_score": 100.0,
+                "matched_skills": [
+                    "mbbs",
+                    "patient care"
+                ],
+                "missing_skills": [
+                    "MD Pediatrics",
+                    "Child Healthcare",
+                    "Vaccination"
+                ],
+                "mandatory_qualification_status": "REVIEW_REQUIRED",
+                "eligibility_status": "REVIEW_REQUIRED",
+                "matched_qualifications": [
+                    "mbbs"
+                ],
+                "missing_qualifications": [
+                    "md pediatrics"
+                ],
+                "experience_years": 5.0,
+                "required_experience": 2
+            }
+        ]
+    }
+]

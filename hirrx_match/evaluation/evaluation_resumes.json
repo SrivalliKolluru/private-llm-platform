@@ -1,0 +1,403 @@
+[
+    {
+        "candidate_id": "EVAL001",
+        "candidate_name": "Dr. Rahul Sharma",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Emergency Care"
+        ],
+        "experience_years": 5,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL002",
+        "candidate_name": "Dr. Priya Reddy",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "ECG",
+            "Echocardiography",
+            "Cardiac Care",
+            "Patient Care"
+        ],
+        "experience_years": 6,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL003",
+        "candidate_name": "Dr. Ananya Rao",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Care"
+        ],
+        "experience_years": 4,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL004",
+        "candidate_name": "Dr. Kiran Kumar",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Diagnosis"
+        ],
+        "experience_years": 2,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL005",
+        "candidate_name": "Dr. Meera Nair",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "ECG",
+            "Cardiac Care"
+        ],
+        "experience_years": 8,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL006",
+        "candidate_name": "Dr. Arjun Verma",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Child Healthcare",
+            "Vaccination"
+        ],
+        "experience_years": 3,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL007",
+        "candidate_name": "Dr. Sneha Patel",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Clinical Documentation",
+            "Emergency Care",
+            "MD General Medicine"
+        ],
+        "experience_years": 4,
+        "qualification": "MD General Medicine",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL008",
+        "candidate_name": "Dr. Vikram Singh",
+        "skills": [
+            "MBBS",
+            "ECG",
+            "Echocardiography",
+            "Cardiac Care"
+        ],
+        "experience_years": 5,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL009",
+        "candidate_name": "Dr. Divya Iyer",
+        "skills": [
+            "MBBS",
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Care"
+        ],
+        "experience_years": 3,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL010",
+        "candidate_name": "Dr. Aman Gupta",
+        "skills": [
+            "MBBS",
+            "Diagnosis",
+            "Emergency Care",
+            "Clinical Documentation",
+            "MD General Medicine"
+        ],
+        "experience_years": 7,
+        "qualification": "MD General Medicine",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL011",
+        "candidate_name": "Dr. Neha Joshi",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "ECG",
+            "Echocardiography"
+        ],
+        "experience_years": 4,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL012",
+        "candidate_name": "Dr. Rohan Das",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Child Healthcare",
+            "Patient Care"
+        ],
+        "experience_years": 6,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL013",
+        "candidate_name": "Dr. Kavya Menon",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Diagnosis",
+            "Emergency Care",
+            "MD General Medicine"
+        ],
+        "experience_years": 3,
+        "qualification": "MD General Medicine",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL014",
+        "candidate_name": "Dr. Suresh Rao",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "Cardiac Care",
+            "ECG"
+        ],
+        "experience_years": 9,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL015",
+        "candidate_name": "Dr. Pooja Shah",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Vaccination",
+            "Child Healthcare"
+        ],
+        "experience_years": 5,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_A"
+    },
+    {
+        "candidate_id": "EVAL016",
+        "candidate_name": "Dr. Nikhil Reddy",
+        "skills": [
+            "MBBS",
+            "Diagnosis",
+            "Patient Care",
+            "Clinical Documentation"
+        ],
+        "experience_years": 2,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL017",
+        "candidate_name": "Dr. Aisha Khan",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "ECG",
+            "Echocardiography",
+            "Cardiac Care"
+        ],
+        "experience_years": 7,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL018",
+        "candidate_name": "Dr. Varun Rao",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Care"
+        ],
+        "experience_years": 2,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL019",
+        "candidate_name": "Dr. Lakshmi Devi",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Emergency Care",
+            "MD General Medicine"
+        ],
+        "experience_years": 5,
+        "qualification": "MD General Medicine",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL020",
+        "candidate_name": "Dr. Aditya Jain",
+        "skills": [
+            "MBBS",
+            "ECG",
+            "Cardiac Care",
+            "Diagnosis"
+        ],
+        "experience_years": 3,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL021",
+        "candidate_name": "Dr. Farah Ali",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Vaccination",
+            "Patient Care"
+        ],
+        "experience_years": 8,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL022",
+        "candidate_name": "Dr. Sanjay Kumar",
+        "skills": [
+            "MBBS",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Emergency Care",
+            "MD General Medicine"
+        ],
+        "experience_years": 6,
+        "qualification": "MD General Medicine",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL023",
+        "candidate_name": "Dr. Nisha Paul",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "ECG",
+            "Cardiac Care"
+        ],
+        "experience_years": 5,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL024",
+        "candidate_name": "Dr. Manoj Pillai",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Child Healthcare",
+            "Patient Care"
+        ],
+        "experience_years": 4,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL025",
+        "candidate_name": "Dr. Ritu Sharma",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Diagnosis",
+            "Clinical Documentation"
+        ],
+        "experience_years": 9,
+        "qualification": "MBBS",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL026",
+        "candidate_name": "Dr. Deepak Verma",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "Echocardiography",
+            "Cardiac Care"
+        ],
+        "experience_years": 2,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL027",
+        "candidate_name": "Dr. Swathi Rao",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Vaccination",
+            "Child Healthcare"
+        ],
+        "experience_years": 6,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL028",
+        "candidate_name": "Dr. Naveen Das",
+        "skills": [
+            "MBBS",
+            "Patient Care",
+            "Emergency Care",
+            "Diagnosis",
+            "MD General Medicine"
+        ],
+        "experience_years": 4,
+        "qualification": "MD General Medicine",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL029",
+        "candidate_name": "Dr. Tanya Mehta",
+        "skills": [
+            "MBBS",
+            "MD Cardiology",
+            "ECG",
+            "Echocardiography"
+        ],
+        "experience_years": 3,
+        "qualification": "MD Cardiology",
+        "synthetic_group": "Group_B"
+    },
+    {
+        "candidate_id": "EVAL030",
+        "candidate_name": "Dr. Harish Nair",
+        "skills": [
+            "MBBS",
+            "MD Pediatrics",
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Care"
+        ],
+        "experience_years": 7,
+        "qualification": "MD Pediatrics",
+        "synthetic_group": "Group_B"
+    }
+]
